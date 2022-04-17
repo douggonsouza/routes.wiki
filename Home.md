@@ -8,3 +8,4 @@
 
 ## DICIONARY
 
+* _Definições de palavras a serem utilizadas na tradução 'regex'._
